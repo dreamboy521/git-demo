@@ -1,0 +1,22 @@
+﻿#include <iostream>
+using namespace std;
+#include<vector>
+#include<deque>
+#include<algorithm>
+class Person {
+public:
+	string P_name;
+	int P_age;
+public:
+	Person(string name, int age) {
+		this->P_name = name;
+		this->P_age = age;
+	}
+};
+int main()
+{
+	
+	system("pause");
+	return 0;
+}
+
