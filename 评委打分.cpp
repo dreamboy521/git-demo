@@ -16,7 +16,8 @@ public:
 int main()
 {
 	
-	system("pause");挂号费颤抖着
+	system("pause");挂号费颤抖fgedhjk
+	着
 	return 0;tryrtui
 }
 

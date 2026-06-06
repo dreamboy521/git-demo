@@ -17,6 +17,6 @@
   <ItemGroup>
     <ClCompile Include="评委打分.cpp">
       <Filter>源文件</Filter>
-    </ClCompile>
+    </ClCompile>tgewatyrwu
   </ItemGroup>
 </Project>
