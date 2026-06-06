@@ -16,7 +16,7 @@ public:
 int main()
 {
 	
-	system("pause");
+	system("pause");挂号费颤抖着
 	return 0;
 }
 
