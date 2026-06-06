@@ -11,13 +11,12 @@ public:
 	Person(string name, int age) {
 		this->P_name = name;
 		this->P_age = age;
-	}
+	}ghjgjh
 };
 int main()
 {
 	
-	system("pause");挂号费颤抖fgedhjk
-	着
-	return 0;tryrtui 我是个好子航
+	system("pause");挂号费颤抖着
+	return 0;
 }
 
